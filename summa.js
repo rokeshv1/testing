@@ -3,3 +3,5 @@ function sayhello(){
     console.log("hello frm fun");
     
 }
+
+const name="rom"
